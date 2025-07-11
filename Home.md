@@ -1,5 +1,5 @@
 [Issues]
-1. rcu stalls will cause time reset to year 1970 and then u cant login webui
+1. rcu stalls will cause system time reset to year 1970 and then u cant login webui
 2. after 1. ntp will eat one core 100%
 
 For 1 and 2, its very easy to happen even at the latest asus FW.
