@@ -6,9 +6,9 @@
 For 1 and 2, its very easy to happen even at the latest ASUS FW. Maybe both are related. Once RCU stall (issue 1)
 happens, the system date is reset to year 1970, and then ntpd will hang on syncing the time (issue 2).
 
-[Solution 1] enable CONFIG_RCU_BOOST and some other rcu related config
-[Solution 2] killall ntpd
-[Workaround 3] move congested 5GHz to clean DFS ch64, when the band is clean, be92u perf is ok
+* [Solution 1] enable CONFIG_RCU_BOOST and some other rcu related config
+* [Solution 2] killall ntpd
+* [Workaround 3] move congested 5GHz to clean DFS ch64, when the band is clean, be92u perf is ok
 
 [Optimization]
 1. remove the asd eating CPU https://www.snbforums.com/threads/what-is-asd-process.76242/page-5#post-817885
