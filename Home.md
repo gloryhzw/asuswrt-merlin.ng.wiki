@@ -13,3 +13,5 @@ happens, the system date is reset to year 1970, and then ntpd will hang on synci
 [Optimization]
 1. remove the asd eating CPU https://www.snbforums.com/threads/what-is-asd-process.76242/page-5#post-817885
 
+[Power Consumption]
+idle: 9W from wall
